@@ -1,14 +1,14 @@
 <!DOCTYPE html>
-<html lang="ru">
+<html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>404 — Страница не найдена</title>
+  <title>404 — Page Not Found</title>
   <style>
     body {
-      font-family: sans-serif;
-      background-color: #f4f4f9;
-      color: #333;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background-color: #0b1120;
+      color: #e2e8f0;
       display: flex;
       justify-content: center;
       align-items: center;
@@ -18,34 +18,47 @@
     }
     .box {
       padding: 20px;
+      max-width: 450px;
     }
     h1 {
-      font-size: 80px;
+      font-size: 90px;
       margin: 0;
-      color: #4a6cf7;
+      color: #38bdf8;
+      letter-spacing: 2px;
     }
     p {
       font-size: 18px;
-      margin: 15px 0 25px;
+      margin: 15px 0 30px;
+      color: #94a3b8;
     }
-    a {
+    a.btn {
+      display: inline-block;
       text-decoration: none;
-      background-color: #4a6cf7;
-      color: white;
-      padding: 12px 24px;
+      background-color: #38bdf8;
+      color: #0b1120;
+      padding: 12px 28px;
       border-radius: 8px;
       font-weight: bold;
+      transition: background-color 0.2s;
     }
-    a:hover {
-      background-color: #3554d1;
+    a.btn:hover {
+      background-color: #7dd3fc;
     }
   </style>
 </head>
 <body>
   <div class="box">
     <h1>404</h1>
-    <p>Ой! Кажется, такой страницы не существует.</p>
-    <a href="/">Вернуться на главную</a>
+    <p>Oops! The page you're looking for doesn't exist.</p>
+    <a href="./" class="btn" id="home-link">Back to Home</a>
   </div>
+
+  <script>
+    // Если ошибка возникла в глубокой подпапке проекта, направляем в корень репозитория
+    const pathSegments = window.location.pathname.split('/').filter(Boolean);
+    if (window.location.hostname.endsWith('github.io') && pathSegments.length > 1) {
+      document.getElementById('home-link').href = '/' + pathSegments[0] + '/';
+    }
+  </script>
 </body>
 </html>
