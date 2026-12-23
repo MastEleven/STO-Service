@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Site Title</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background-color: #eaedf2;
+      color: #1f2937;
+      line-height: 1.5;
+    }
+
+    /* Верхняя шапка */
+    header {
+      background-color: #112d66;
+      color: #ffffff;
+      padding: 14px 24px;
+    }
+    .header-container {
+      max-width: 1020px;
+      margin: 0 auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      text-decoration: none;
+      color: #ffffff;
+      font-size: 18px;
+    }
+    /* Размер маленького логотипа в шапке */
+    .brand img {
+      height: 32px;
+      width: auto;
+      object-fit: contain;
+    }
+    nav {
+      display: flex;
+      gap: 24px;
+    }
+    nav a {
+      color: #e2e8f0;
+      text-decoration: none;
+      font-size: 15px;
+    }
+    nav a:hover {
+      color: #ffffff;
+      text-decoration: underline;
+    }
+
+    /* Основной контейнер с двумя карточками */
+    .main-container {
+      max-width: 1020px;
+      margin: 32px auto;
+      padding: 0 20px;
+      display: grid;
+      grid-template-columns: 1.35fr 1fr;
+      gap: 24px;
+      align-items: start;
+    }
+    @media (max-width: 768px) {
+      .main-container {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    /* Карточки */
+    .card {
+      background-color: #ffffff;
+      border-radius: 6px;
+      padding: 32px;
+      box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
+      min-height: 280px;
+    }
+
+    /* Квадрат под логотип в правой карточке */
+    .logo-square {
+      width: 112px;
+      height: 112px;
+      background-color: #112d66;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 20px;
+      border-radius: 4px;
+      overflow: hidden;
+    }
+    .logo-square img {
+      max-width: 80%;
+      max-height: 80%;
+      object-fit: contain;
+    }
+
+    h1 {
+      margin: 0 0 16px 0;
+      font-size: 24px;
+      color: #111827;
+    }
+    h2 {
+      margin: 0 0 20px 0;
+      font-size: 17px;
+      color: #111827;
+    }
+    p {
+      margin: 0 0 16px 0;
+      color: #4b5563;
+      font-size: 15px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Верхняя панель -->
+  <header>
+    <div class="header-container">
+      <a href="#" class="brand">
+        <!-- СЮДА ВСТАВИТЬ ЛОГОТИП (замените logo.png на имя вашего файла) -->
+        <!-- <img src="logo.png" alt="Logo"> -->
+        
+        <!-- СЮДА ВСТАВИТЬ НАЗВАНИЕ -->
+        <div><strong>STO Security</strong> <span style="color: #cbd5e1;">Subtitle</span></div>
+      </a>
+
+      <!-- Кнопки меню в шапке -->
+      <nav>
+        <a href="#">Page 1</a>
+        <a href="#">Page 2</a>
+        <a href="#">Page 3</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Основная часть с двумя карточками -->
+  <main class="main-container">
+    
+    <!-- Левая широкая карточка -->
+    <section class="card">
+      <h1>Main Heading</h1>
+      <p>Your main text, forms, or buttons will go here.</p>
+    </section>
+
+    <!-- Правая узкая карточка -->
+    <aside class="card">
+      <h2>About Project</h2>
+      
+      <!-- Большой квадрат для логотипа -->
+      <div class="logo-square">
+        <!-- СЮДА ВСТАВИТЬ ЛОГОТИП (уберите знаки комментирования вокруг тега img) -->
+        <!-- <img src="logo.png" alt="Logo"> -->
+      </div>
+
+      <p>Short description of your project or community.</p>
+    </aside>
+
+  </main>
+
+</body>
+</html>
